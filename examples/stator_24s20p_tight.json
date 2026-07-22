@@ -1,0 +1,60 @@
+{
+  "cell": {
+    "nestSleeveDepthMM": 40,
+    "nestTopZMM": 299.5,
+    "platformRadialClearanceMM": 1,
+    "platformStopZMM": 264,
+    "postRadialClearanceMM": 0.02,
+    "sleeveRadialClearanceMM": 0.02,
+    "stripPitchMM": 120,
+    "stripWidthMM": 150,
+    "stripZMM": 300,
+    "tabCount": 3,
+    "tabWidthMM": 0.3
+  },
+  "description": "24-slot / 20-pole BLDC stator with precision 20 um radial sleeve and bore-post clearance for rapid radial conduction.",
+  "lamination": {
+    "coatThicknessMM": 0.01,
+    "poles": 20,
+    "rotorBoreMM": 53.8,
+    "rotorODMM": 62.2,
+    "rotorRingAreaMM2": 671.34,
+    "sheetCount": 140,
+    "sheetThicknessMM": 0.2,
+    "slots": 24,
+    "statorBoreMM": 68.86,
+    "statorODMM": 111.1,
+    "statorRingAreaMM2": 3117.86,
+    "yokeWidthMM": 6
+  },
+  "name": "24s20p Stator — Tight Fit (20 um)",
+  "press": {
+    "ambientTempC": 25,
+    "clampPressureMPa": 3,
+    "coolSeconds": 180,
+    "faceContactWPerM2K": 2000,
+    "heatedBorePost": true,
+    "heatedSleeve": true,
+    "holdSeconds": 120,
+    "kAcrossWPerMK": 2,
+    "platenTempC": 240,
+    "tabDwellS": 0.08,
+    "targetCoreTempC": 220
+  },
+  "stage": {
+    "accelG": 2,
+    "beltStiffnessKNPerMM": 1.5,
+    "cornerTolUm": 20,
+    "drivesPerAxis": 2,
+    "feedMPerMin": 40,
+    "freqErrorFraction": 0.1,
+    "inputShaping": true,
+    "loopHz": 120,
+    "massErrorFraction": 0.05,
+    "motorContinuousTorqueNm": 1.69,
+    "motorInertiaKgM2": 9.31e-05,
+    "motorPeakTorqueNm": 4.39,
+    "pulleyPitchDiameterMM": 31.83,
+    "stageMassKg": 1.5
+  }
+}

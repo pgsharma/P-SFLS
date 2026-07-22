@@ -1,0 +1,60 @@
+{
+  "cell": {
+    "nestSleeveDepthMM": 40,
+    "nestTopZMM": 299.5,
+    "platformRadialClearanceMM": 1,
+    "platformStopZMM": 264,
+    "postRadialClearanceMM": 0.04,
+    "sleeveRadialClearanceMM": 0.04,
+    "stripPitchMM": 120,
+    "stripWidthMM": 150,
+    "stripZMM": 300,
+    "tabCount": 3,
+    "tabWidthMM": 0.3
+  },
+  "description": "High-throughput 50 m/min, 5 g belt stage (0.8 kg head, 2.0 kN/mm belt, ZV shaping) with 40 um press clearance.",
+  "lamination": {
+    "coatThicknessMM": 0.01,
+    "poles": 20,
+    "rotorBoreMM": 53.8,
+    "rotorODMM": 62.2,
+    "rotorRingAreaMM2": 671.34,
+    "sheetCount": 140,
+    "sheetThicknessMM": 0.2,
+    "slots": 24,
+    "statorBoreMM": 68.86,
+    "statorODMM": 111.1,
+    "statorRingAreaMM2": 3117.86,
+    "yokeWidthMM": 6
+  },
+  "name": "24s20p Stator — High-Speed 5g (40 um)",
+  "press": {
+    "ambientTempC": 25,
+    "clampPressureMPa": 3,
+    "coolSeconds": 180,
+    "faceContactWPerM2K": 2000,
+    "heatedBorePost": true,
+    "heatedSleeve": true,
+    "holdSeconds": 120,
+    "kAcrossWPerMK": 2,
+    "platenTempC": 240,
+    "tabDwellS": 0.08,
+    "targetCoreTempC": 220
+  },
+  "stage": {
+    "accelG": 5,
+    "beltStiffnessKNPerMM": 2,
+    "cornerTolUm": 20,
+    "drivesPerAxis": 2,
+    "feedMPerMin": 50,
+    "freqErrorFraction": 0.1,
+    "inputShaping": true,
+    "loopHz": 120,
+    "massErrorFraction": 0.05,
+    "motorContinuousTorqueNm": 1.69,
+    "motorInertiaKgM2": 9.31e-05,
+    "motorPeakTorqueNm": 4.39,
+    "pulleyPitchDiameterMM": 31.83,
+    "stageMassKg": 0.8
+  }
+}
