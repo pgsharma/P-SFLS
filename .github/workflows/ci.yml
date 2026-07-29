@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-verify:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run analytical & convergence verification suite
+        run: make test
+
+      - name: Build headless CLI and run example decks
+        run: |
+          make cli
+          .build/psfls examples/stator_24s20p_loose.json
+          .build/psfls examples/stator_24s20p_tight.json
+          .build/psfls --sweep-gap examples/stator_24s20p_loose.json
+
+      - name: Build native macOS .app bundle
+        run: |
+          make app
+          plutil -lint dist/P-SFLS.app/Contents/Info.plist
+          test -x dist/P-SFLS.app/Contents/MacOS/P-SFLS
