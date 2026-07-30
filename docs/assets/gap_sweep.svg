@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260">
+  <rect width="760" height="260" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="64" y="22" font-size="13" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,sans-serif" fill="#f0f6fc">Hot-Press Core Heat-Up Time vs. Radial Sleeve / Bore-Post Air Gap (240 °C → 220 °C)</text>
+  <line x1="64" y1="47.0" x2="726" y2="47.0" stroke="#6e7681" stroke-dasharray="5 4" stroke-width="1.1"/>
+  <text x="722" y="42.0" text-anchor="end" font-size="10.5" font-family="ui-monospace,Menlo,monospace" fill="#8b949e">Faces-only limit: 456 s (no radial heating)</text>
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="64" y1="216.0" x2="726" y2="216.0"/><line x1="64" y1="178.9" x2="726" y2="178.9"/><line x1="64" y1="141.8" x2="726" y2="141.8"/><line x1="64" y1="104.8" x2="726" y2="104.8"/><line x1="64" y1="67.7" x2="726" y2="67.7"/>
+  </g>
+  <g font-size="10.5" font-family="ui-monospace,Menlo,monospace" fill="#8b949e" text-anchor="end">
+    <text x="56" y="220.0">0 s</text><text x="56" y="182.9">100 s</text><text x="56" y="145.8">200 s</text><text x="56" y="108.8">300 s</text><text x="56" y="71.7">400 s</text>
+  </g>
+  <g font-size="10.5" font-family="ui-monospace,Menlo,monospace" fill="#8b949e" text-anchor="middle">
+    <text x="64.0" y="234">0 µm</text><text x="201.9" y="234">100 µm</text><text x="339.8" y="234">200 µm</text><text x="477.8" y="234">300 µm</text><text x="615.7" y="234">400 µm</text><text x="684.6" y="234">450 µm</text>
+  </g>
+  <text x="395.0" y="252" text-anchor="middle" font-size="11" font-family="-apple-system,BlinkMacSystemFont,sans-serif" fill="#8b949e">Radial air gap per side (µm) — 111.1 mm OD, 29.4 mm 24-slot electrical-steel stack</text>
+  <polygon points="91.6,216.0 91.6,186.0 119.2,168.3 167.4,146.4 270.9,118.7 408.8,99.3 684.6,80.9 684.6,216.0" fill="#f97316" fill-opacity="0.14"/>
+  <polyline points="91.6,186.0 119.2,168.3 167.4,146.4 270.9,118.7 408.8,99.3 684.6,80.9" fill="none" stroke="#f97316" stroke-width="2.4"/>
+  <circle cx="91.6" cy="186.0" r="4.5" fill="#22c55e" stroke="#0f172a" stroke-width="1.5"/><text x="95.6" y="174.0" text-anchor="start" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e2e8f0" font-weight="600">81s (1.0x)</text><circle cx="119.2" cy="168.3" r="4.5" fill="#22c55e" stroke="#0f172a" stroke-width="1.5"/><text x="119.2" y="156.3" text-anchor="middle" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e2e8f0" font-weight="600">128s (1.6x)</text><circle cx="167.4" cy="146.4" r="4.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1.5"/><text x="167.4" y="134.4" text-anchor="middle" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e2e8f0" font-weight="600">188s (2.3x)</text><circle cx="270.9" cy="118.7" r="4.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1.5"/><text x="270.9" y="106.7" text-anchor="middle" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e2e8f0" font-weight="600">262s (3.2x)</text><circle cx="408.8" cy="99.3" r="4.5" fill="#ef4444" stroke="#0f172a" stroke-width="1.5"/><text x="408.8" y="87.3" text-anchor="middle" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e2e8f0" font-weight="600">315s (3.9x)</text><circle cx="684.6" cy="80.9" r="4.5" fill="#ef4444" stroke="#0f172a" stroke-width="1.5"/><text x="680.6" y="66.9" text-anchor="end" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e2e8f0" font-weight="600">364s (4.5x)</text>
+</svg>
